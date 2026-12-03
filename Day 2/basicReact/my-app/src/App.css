@@ -1,0 +1,4 @@
+/* Layout helpers kept here; most styling is Tailwind utilities. */
+#root {
+  min-height: 100vh;
+}
